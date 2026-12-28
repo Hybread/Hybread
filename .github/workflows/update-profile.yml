@@ -1,9 +1,9 @@
-name: Update profile telemetry
+name: Update profile card
 
 on:
   workflow_dispatch:
   schedule:
-    - cron: "17 0 * * *"
+    - cron: "7 16 * * *" # 00:07 in Malaysia
 
 permissions:
   contents: write
@@ -18,29 +18,23 @@ jobs:
     timeout-minutes: 10
 
     steps:
-      - name: Check out profile repository
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
 
-      - name: Set up Python
-        uses: actions/setup-python@v5
+      - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
 
-      - name: Generate profile cards
-        env:
-          GITHUB_USERNAME: ${{ github.repository_owner }}
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Draw the card
         run: python today.py
 
-      - name: Commit updated telemetry
+      - name: Commit if it changed
         run: |
-          if git diff --quiet -- assets/; then
-            echo "No telemetry changes."
+          git add assets
+          if git diff --cached --quiet; then
+            echo "No changes."
             exit 0
           fi
-
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/profile-dark.svg assets/profile-light.svg
-          git commit -m "chore: update profile telemetry"
+          git commit -m "Update card date"
           git push
