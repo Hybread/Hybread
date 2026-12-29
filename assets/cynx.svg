@@ -8,6 +8,6 @@ text { font-family: "Segoe UI", system-ui, -apple-system, Roboto, "Noto Sans", A
 @media (prefers-reduced-motion: reduce) { .p { animation: none; } }
 </style>
 <rect width="250" height="92" rx="24" fill="#1c1a1a"/>
-<g class="i" stroke="#f0a24b" transform="translate(70 28) scale(1.500)"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c5 5 5 13 0 18M12 3c-5 5-5 13 0 18"/></g>
-<text x="120" y="57" font-size="30" class="s">CYNX</text>
+<g class="i" stroke="#f0a24b" transform="translate(61.0 28) scale(1.500)"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c5 5 5 13 0 18M12 3c-5 5-5 13 0 18"/></g>
+<text x="111.0" y="57" font-size="30" class="s" textLength="78">CYNX</text>
 </svg>
