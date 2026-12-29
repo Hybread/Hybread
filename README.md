@@ -5,9 +5,10 @@
   </picture>
 </a>
 <p align="center">
-  <a href="https://cynx.fun"><img alt="CYNX" src="./assets/cynx.svg" width="32%"></a>
-  <a href="https://github.com/Hybread/CTF-Write-ups"><img alt="CTF write-ups" src="./assets/writeups.svg" width="32%"></a>
-  <a href="https://www.linkedin.com/in/koh-tom-han"><img alt="LinkedIn" src="./assets/linkedin.svg" width="32%"></a>
+  <a href="https://hybread.github.io"><img alt="Website" src="./assets/website.svg" width="24%"></a>
+  <a href="https://cynx.fun"><img alt="CYNX" src="./assets/cynx.svg" width="24%"></a>
+  <a href="https://github.com/Hybread/CTF-Write-ups"><img alt="CTF write-ups" src="./assets/writeups.svg" width="24%"></a>
+  <a href="https://www.linkedin.com/in/koh-tom-han"><img alt="LinkedIn" src="./assets/linkedin.svg" width="24%"></a>
 </p>
 
 I reverse engineer binaries and malware for fun, and build CTF challenges.

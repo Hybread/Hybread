@@ -15,6 +15,7 @@ CVES = [
 ]
 
 BUTTONS = {
+    "website": ("Website", '<path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/>'),
     "cynx": ("CYNX", '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c5 5 5 13 0 18M12 3c-5 5-5 13 0 18"/>'),
     "writeups": ("Write-ups", '<path d="M6 21V4M6 4h12l-3 4.5L18 13H6"/>'),
     "linkedin": ("LinkedIn", '<circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0116 0"/>'),
@@ -93,12 +94,12 @@ def card(phone, now):
 
 
 def button(label, paths):
-    left = round((320 - 56 - len(label) * 16) / 2)
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="320" height="96" viewBox="0 0 320 96" role="img" aria-label="{label}">
+    left = round((250 - 50 - len(label) * 15) / 2)
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="250" height="92" viewBox="0 0 250 92" role="img" aria-label="{label}">
 {STYLE}
-<rect width="320" height="96" rx="26" fill="{TILE}"/>
-{icon(left, 28, 40, paths, TOAST)}
-{text(left + 56, 59, 32, label, "s")}
+<rect width="250" height="92" rx="24" fill="{TILE}"/>
+{icon(left, 28, 36, paths, TOAST)}
+{text(left + 50, 57, 30, label, "s")}
 </svg>
 """
 
