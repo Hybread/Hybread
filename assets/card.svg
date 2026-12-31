@@ -9,7 +9,7 @@ text { font-family: "Segoe UI", system-ui, -apple-system, Roboto, "Noto Sans", A
 </style>
 <defs><radialGradient id="glow" cx=".2" cy=".42" r=".95"><stop offset="0" stop-color="#7a4f2d"/><stop offset=".5" stop-color="#3a2618"/><stop offset="1" stop-color="#1c1a1a"/></radialGradient></defs>
 <rect width="1120" height="476" rx="30" fill="#0f0e0e"/>
-<text x="1086" y="56" font-size="27" text-anchor="end"><tspan class="b toast">Thursday</tspan><tspan class="dim" dx="14">31 December 2026</tspan></text>
+<text x="1086" y="56" font-size="27" text-anchor="end"><tspan class="b toast">Friday</tspan><tspan class="dim" dx="14">1 January 2027</tspan></text>
 <rect x="20" y="86" width="560" height="370" rx="22" fill="url(#glow)"/>
 <circle cx="56" cy="125" r="6" fill="#f0a24b"/><text x="72" y="132" font-size="21" class="s">Now playing</text>
 <rect x="50" y="160" width="160" height="160" rx="18" fill="#2a2321"/>
